@@ -6,7 +6,6 @@ import AboutCard from "../Components/AboutCard";
 const About = () => {
   return (
     <div className="w-full px-4 sm:px-6 md:px-8 lg:px-10 xl:px-27">
-
       {/* Three Conference Pillars */}
             {/* Conference Introduction */}
       <div className="w-full pt-40 sm:pt-20 md:pt-14 lg:pt-16 xl:pt-20">

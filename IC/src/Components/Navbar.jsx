@@ -13,9 +13,10 @@ const Navbar = () => {
     { name: 'Contact', href: '#contact' },
   ]
 
+  const registrationLink = 'https://docs.google.com/forms/d/e/1FAIpQLSep83W29byuakAXdzNN3KgMdLCpF4bKl2Q-FV89e_jml2pyVw/viewform?usp=publish-editor'
+
   return (
     <nav className="w-full border-b border-[#DCE8E8] bg-[#FDFEFE]">
-
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 md:px-10">
 
         {/* Conference Title */}
@@ -40,6 +41,16 @@ const Navbar = () => {
             </li>
           ))}
         </ul>
+
+        {/* Registration Button */}
+        <a
+          href={registrationLink}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hidden rounded-md bg-[#003B68] px-5 py-2.5 text-sm font-bold text-white transition-colors hover:bg-[#00518A] lg:inline-flex"
+        >
+          Register Now
+        </a>
 
         {/* Mobile Menu Button */}
         <button
@@ -98,10 +109,20 @@ const Navbar = () => {
                 </a>
               </li>
             ))}
+            <li className="pt-4">
+              <a
+                href={registrationLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => setIsOpen(false)}
+                className="block rounded-md bg-[#003B68] px-5 py-3 text-center text-sm font-bold text-white transition-colors hover:bg-[#00518A]"
+              >
+                Register Now
+              </a>
+            </li>
           </ul>
         </div>
       )}
-
     </nav>
   )
 }
