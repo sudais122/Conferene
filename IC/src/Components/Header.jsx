@@ -1,4 +1,4 @@
-const Header = () => {
+ const Header = () => {
   return (
     <header className="w-full border-b border-[#DCE8E8] bg-[#EFF9F8] px-4 py-3 sm:px-6 md:px-10 md:py-4">
       <div className="mx-auto flex max-w-7xl flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">

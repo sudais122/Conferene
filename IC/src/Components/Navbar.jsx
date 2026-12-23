@@ -13,17 +13,18 @@ const Navbar = () => {
     { name: 'Contact', href: '#contact' },
   ]
 
-  const registrationLink = 'https://docs.google.com/forms/d/e/1FAIpQLSep83W29byuakAXdzNN3KgMdLCpF4bKl2Q-FV89e_jml2pyVw/viewform?usp=publish-editor'
+  const registrationLink =
+    'https://docs.google.com/forms/d/e/1FAIpQLSep83W29byuakAXdzNN3KgMdLCpF4bKl2Q-FV89e_jml2pyVw/viewform?usp=publish-editor'
 
   return (
     <nav className="w-full border-b border-[#DCE8E8] bg-[#FDFEFE]">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 md:px-10">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-4 py-3 sm:px-6 md:px-10">
 
         {/* Conference Title */}
         <a
           href="#home"
           onClick={() => setIsOpen(false)}
-          className="max-w-[240px] text-sm font-bold leading-tight text-[#003B68] sm:max-w-sm sm:text-base md:text-lg"
+          className="min-w-0 max-w-[240px] text-xs font-bold leading-tight text-[#003B68] sm:max-w-sm sm:text-base md:text-lg"
         >
           1st International Conference on Health, Nutrition, Mental Well-Being & Sports Sciences
         </a>
@@ -42,12 +43,13 @@ const Navbar = () => {
           ))}
         </ul>
 
-        {/* Registration Button */}
+        {/* Registration Button - Always Visible */}
         <a
           href={registrationLink}
           target="_blank"
           rel="noopener noreferrer"
-          className="hidden rounded-md bg-[#003B68] px-5 py-2.5 text-sm font-bold text-white transition-colors hover:bg-[#00518A] lg:inline-flex"
+          onClick={() => setIsOpen(false)}
+          className="inline-flex shrink-0 items-center justify-center whitespace-nowrap rounded-md bg-[#003B68] px-3 py-2 text-xs font-bold text-white transition-colors hover:bg-[#00518A] sm:px-5 sm:py-2.5 sm:text-sm"
         >
           Register Now
         </a>
@@ -56,7 +58,7 @@ const Navbar = () => {
         <button
           type="button"
           onClick={() => setIsOpen(!isOpen)}
-          className="rounded-md border border-[#DCE8E8] p-2 text-[#003B68] transition-colors hover:bg-[#EFF9F8] lg:hidden"
+          className="shrink-0 rounded-md border border-[#DCE8E8] p-2 text-[#003B68] transition-colors hover:bg-[#EFF9F8] lg:hidden"
           aria-label={isOpen ? 'Close menu' : 'Open menu'}
           aria-expanded={isOpen}
         >
@@ -109,17 +111,6 @@ const Navbar = () => {
                 </a>
               </li>
             ))}
-            <li className="pt-4">
-              <a
-                href={registrationLink}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => setIsOpen(false)}
-                className="block rounded-md bg-[#003B68] px-5 py-3 text-center text-sm font-bold text-white transition-colors hover:bg-[#00518A]"
-              >
-                Register Now
-              </a>
-            </li>
           </ul>
         </div>
       )}
