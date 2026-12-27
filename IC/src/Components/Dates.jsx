@@ -9,12 +9,12 @@ const milestones = [
   {
     label: "Milestone 2",
     title: "Abstract Submission Deadline",
-    date: "23th January 2027",
+    date: "23rd January 2027",
   },
   {
     label: "Milestone 3",
     title: "Notification of Acceptance",
-    date: "23th February 2027",
+    date: "23rd February 2027",
   },
   {
     label: "Milestone 4",
