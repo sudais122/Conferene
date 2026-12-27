@@ -4,17 +4,17 @@ const milestones = [
   {
     label: "Milestone 1",
     title: "Registration Opens",
-    date: "15th December 2026",
+    date: "26th December 2026",
   },
   {
     label: "Milestone 2",
     title: "Abstract Submission Deadline",
-    date: "15th January 2027",
+    date: "23th January 2027",
   },
   {
     label: "Milestone 3",
     title: "Notification of Acceptance",
-    date: "15th February 2027",
+    date: "23th February 2027",
   },
   {
     label: "Milestone 4",
